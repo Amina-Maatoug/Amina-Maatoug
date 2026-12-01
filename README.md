@@ -1,41 +1,64 @@
 # Amina Maatoug
  
-**Engineering Student | Data & Analytics | Tunisia**
+**Software Engineering Student | AI & Machine Learning | Data & BI**
  
-I turn raw data into clear insights, from exploratory analysis and machine learning models to dashboards that support decisions. I am an engineering student looking for a final-year internship (PFE) in data, BI, and AI.
+Engineering student at the International Institute of Technology (Sfax, Tunisia), with hands-on experience in AI agents, RAG systems, machine learning and data analysis. I have completed three internships in AI and ML engineering, and I'm looking for a final-year internship (PFE) where I can apply these skills to real-world problems.
  
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://amina-maatoug.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amina-maatoug/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aminamaatoug.contact@gmail.com)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/aminamaatoug)
  
 ---
  
-## Focus Areas
+## Experience
  
-- **Data Analysis & Business Intelligence:** data cleaning, exploration, and dashboards with Power BI and Tableau
-- **Machine Learning:** model building and evaluation with Scikit-learn and PyTorch
-- **Software Development:** web and application development in Python, JavaScript, Java, and PHP
+**Agentic AI Engineering Intern** · Ampere Software Technology (Renault Group) · Jul – Aug 2026
+Built an AI agent that validates automotive diagnostic specifications (ODX, ISO 22901) against UDS services (ISO 14229), working with diagnostic engineers.
+`Python` `LangGraph` `RAG` `ChromaDB` `MCP` `GitHub Copilot SDK`
+ 
+**AI Engineering Intern** · Smartovate (remote, England) · Feb – Mar 2026
+Contributed to a RAG-based learning assistant deployed on Microsoft Azure, using Azure AI Search, embeddings and vector search in production.
+`Azure OpenAI` `Azure AI Search` `Python` `RAG`
+ 
+**Machine Learning Intern** · Altersis Group, Qim info · Jul – Aug 2025
+Developed a root-cause analysis system that detects and explains microservice anomalies, with LLM-generated diagnostic reports.
+`Python` `Scikit-learn` `OpenRouter API` `Prompt Engineering`
+ 
+## Selected Projects
+ 
+**Chest X-Ray Disease Detection & Report Generation** · `PyTorch` `YOLO` `BLIP` `FastAPI`
+Pipeline on 18K chest X-rays. Compared 4 YOLO models (51.2% mAP@50) and fine-tuned BLIP for report generation (0.32 ROUGE-L, 0.36 METEOR), served through a web app.
+ 
+**Sentiment Analysis Transformer** · `Python` `PyTorch`
+Transformer implemented from scratch for IMDB sentiment classification (76.49% accuracy).
+ 
+**Sales Performance Ranking** · `Power BI` `Power Apps` `Power Automate` `Dataverse`
+Dataverse data model feeding an interactive Power BI ranking report, with a Power Apps entry app that updates the ranking in near real time.
+ 
+**AdventureWorks BI Pipeline** · `SQL Server` `SSIS` `SSAS` `Power BI`
+End-to-end BI pipeline covering dimensional modeling, ETL, a data warehouse, an analytical model and KPI dashboards.
+ 
 ## Technical Skills
  
-| Category | Technologies |
+| Area | Technologies |
 |---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Data & ML** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) |
-| **BI & Cloud** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) |
-| **Web** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
-| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white) |
+| **Generative AI & Agents** | LLMs, RAG, LangGraph, MCP, Embeddings, ChromaDB, Prompt Engineering |
+| **ML & Data Science** | PyTorch, Scikit-learn, Fine-Tuning, Computer Vision (CNN), Pandas, NumPy, Matplotlib, Seaborn |
+| **Languages & Web** | Python, SQL, JavaScript, Java, C, R, Spring Boot, REST APIs, Angular, Laravel, ASP.NET |
+| **Data & BI** | SQL Server, SSIS, SSAS, Power BI, DAX, Tableau, MySQL, PostgreSQL, MongoDB |
+| **Tools & Cloud** | Azure, Docker, Git/GitHub, Ollama, Linux, Odoo, Bonita Studio |
  
-## GitHub Activity
+## Certifications
  
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Amina-Maatoug&layout=compact&theme=default&hide_border=true&langs_count=6" alt="Top languages" />
-</p>
-## Featured Projects
+- Google Data Analytics Professional Certificate (Google, Coursera) · Dec 2025
+- Future AWS AI Scientist Nanodegree (AWS AI & ML Scholars) · Aug – Nov 2025
+- Microsoft Certified: Azure Data Fundamentals, DP-900 · Jun 2025
+## Education
  
-<!-- Pin your best 3-4 repositories on your profile, or list them here: -->
-<!-- - [Project name](link): one-line description of the problem, the approach, and the result. -->
- 
+- **Engineering Degree in Software Engineering & Business Intelligence**, International Institute of Technology, Sfax · 2024 – 2027
+- **Bachelor's in ICT Management**, ISET Com, Tunis · 2021 – 2024
 ---
  
-*Open to final-year internship (PFE) opportunities. Feel free to reach out.*
+*Open to final-year internship (PFE) opportunities in AI, ML and data. Feel free to reach out.*
+ 
